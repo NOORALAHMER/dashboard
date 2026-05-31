@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+pandas
+numpy
+supervision
+scikit-learn
+torch
+fastapi
+uvicorn[standard]
+python-multipart
+joblib
